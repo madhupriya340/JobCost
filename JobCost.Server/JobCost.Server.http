@@ -1,0 +1,6 @@
+@JobCost.Server_HostAddress = http://localhost:5200
+
+GET {{JobCost.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
